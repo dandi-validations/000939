@@ -1,0 +1,71 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000939 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A1808/sub-A1808_ses-190807_behavior+ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A1813/sub-A1813_ses-190408_behavior+ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A1815/sub-A1815_ses-190523_behavior+ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A1821/sub-A1821_ses-190910_behavior+ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A1824/sub-A1824_ses-190827_behavior+ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3701/sub-A3701_ses-191119_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3702/sub-A3702_ses-191126_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3703/sub-A3703_ses-191215_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3705/sub-A3705_ses-200306_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3706/sub-A3706_ses-200313_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3707/sub-A3707_ses-200317_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3708/sub-A3708_ses-200317b_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3709/sub-A3709_ses-200601_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3710/sub-A3710_ses-200609_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3711/sub-A3711_ses-200810b_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3712/sub-A3712_ses-200903a_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3713/sub-A3713_ses-200909a_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3716/sub-A3716_ses-201015b_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3717/sub-A3717_ses-201021_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3723/sub-A3723_ses-201115_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3728/sub-A3728_ses-210309b_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A3730/sub-A3730_ses-210323b_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A5505/sub-A5505_ses-200831_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A5506/sub-A5506_ses-200914a_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A5507/sub-A5507_ses-200920_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A5508/sub-A5508_ses-200930_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A5801/sub-A5801_ses-200924_behavior+ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A6211/sub-A6211_ses-210407_behavior+ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A6215/sub-A6215_ses-210610_behavior+ecephys+ogen.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/000939/sub-A6216/sub-A6216_ses-210623_behavior+ecephys+ogen.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 30)
+Registered 30 of 30 files with their S3 URLs (none downloaded).
+Left out 1 files that the manifest gives no SHA-256 digest. Each is reported as an error.
+=== Validating Dandiset 000939 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 0
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/000939/000939/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000939/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
